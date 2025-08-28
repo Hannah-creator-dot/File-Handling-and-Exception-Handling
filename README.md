@@ -42,5 +42,3 @@ HELLO WORLD
 THIS IS A TEST.
 ```
 
-## Author
-Generated as part of a Python assignment on File Handling and Exception Handling.
